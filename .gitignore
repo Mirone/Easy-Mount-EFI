@@ -1,0 +1,12 @@
+build/
+*.build/
+.DS_Store
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.xcactivitylog
+*.xcscheme
+*.xcuserstate
+*.xcworkspace/
+!default.xcworkspace
