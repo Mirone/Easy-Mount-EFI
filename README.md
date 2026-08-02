@@ -7,7 +7,7 @@
 
 <img src="https://img.shields.io/github/stars/Mirone/Easy-Mount-EFI?style=flat&label=Stars&color=64748b" />
 <img src="https://img.shields.io/github/downloads/Mirone/Easy-Mount-EFI/total?style=flat&label=Downloads&color=64748b" />
-<img src="https://img.shields.io/github/v/release/Easy-Mount-EFI?style=flat&label=Version&color=64748b" />
+<img src="https://img.shields.io/github/v/release/Mirone/Easy-Mount-EFI?style=flat&label=Version&color=64748b" />
 
 </p>
 
