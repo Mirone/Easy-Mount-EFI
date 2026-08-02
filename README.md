@@ -3,6 +3,13 @@
 </p>
 <h2 align="center">Easy Mount EFI</h2>
 
+<p align="center">
+
+<img src="https://img.shields.io/github/stars/Mirone/Easy-Mount-EFI?style=flat&label=Stars&color=64748b" />
+<img src="https://img.shields.io/github/downloads/Mirone/Easy-Mount-EFI/total?style=flat&label=Downloads&color=64748b" />
+<img src="https://img.shields.io/github/v/release/Easy-Mount-EFI?style=flat&label=Version&color=64748b" />
+
+</p>
 
 **Easy Mount EFI**  is a lightweight and efficient App Agent developed with AppleScriptObjc to quickly and safely mount and unmount EFI partitions on macOS.
 
