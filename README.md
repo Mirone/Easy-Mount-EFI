@@ -54,7 +54,7 @@ Easy Mount EFI lives in the menu bar. Click the icon to open the main window and
 
 ### 2. Main window
 
-|<img alt="Menu Bar Extra" src="PrtSc/Main.png" width=283>|
+|<img alt="Main Window" src="PrtSc/Main.png" width=283>|
 |:----------|
 | **Fig. 1**. *Main Window* |
 
@@ -103,7 +103,7 @@ The eject button ejects the **entire physical disk** and every volume on it, so 
 
 ### 3. App Info
 
-|<img alt="Menu Bar Extra" src="PrtSc/Information.png" width=283>|
+|<img alt="Information Window" src="PrtSc/Information.png" width=283>|
 |:----------|
 | **Fig. 2**. *Information Window* |
 
@@ -119,7 +119,7 @@ Opened with the gear button. It has two tabs, **Preferences** and **Security**, 
 
 ### Preferences
 
-|<img alt="Menu Bar Extra" src="PrtSc/Settings_01.png" width=283>|
+|<img alt="Preferences Window" src="PrtSc/Settings_01.png" width=283>|
 |:----------|
 | **Fig. 3**. *Preferences Window* |
 
@@ -139,7 +139,7 @@ Opened with the gear button. It has two tabs, **Preferences** and **Security**, 
 
 ### Security
 
-|<img alt="Menu Bar Extra" src="PrtSc/Settings_02.png" width=283>|
+|<img alt="Security Window" src="PrtSc/Settings_02.png" width=283>|
 |:----------|
 | **Fig. 4**. *Security Window* |
 
