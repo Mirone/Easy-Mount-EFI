@@ -1,4 +1,4 @@
-# <p align="center">
+<p align="center">
   <img alt="Easy Mount EFI" src="https://i.ibb.co/S7Dyj4x4/Easy-Mount-EFI.png" width="250">
 </p>
 <h2 align="center">Easy Mount EFI</h2>
@@ -19,13 +19,13 @@ O Easy Mount EFI fica na barra de menus e lista a partição EFI de cada disco f
 
 ## Destaques
 
-- Monte e desmonte a partição EFI de qualquer disco interno ou externo com um único interruptor.
-- Veja de qual disco você iniciou e qual bootloader ele usa (OpenCore com a versão, Clover ou Apple iBoot).
+- Monte e desmonte a partição EFI de qualquer disco interno ou externo com um único clique.
+- Veja de qual disco você iniciou e qual bootloader ele usa (OpenCore, Clover ou Apple iBoot).
 - Faça o backup de toda a pasta `EFI` em um ZIP com um clique, antes de mudar qualquer coisa.
-- Ejete discos externos com segurança. O disco de onde você iniciou e os discos internos nunca podem ser ejetados.
+- Ejete discos externos com segurança. O disco de Boot e os discos internos nunca podem ser ejetados.
 - Clique com o botão direito em um disco no Finder para montar ou desmontar a partição EFI dele.
 - Helper privilegiado opcional: sem pedir a senha de administrador a cada operação.
-- Sinaliza partições que acabam montadas somente para leitura e mantém a lista sincronizada quando discos são conectados, removidos ou montados fora do app.
+- Sinaliza partições que acabam montadas somente como leitura e mantém a lista sincronizada quando discos são conectados, removidos ou montados fora do app.
 - Atualizações automáticas, assinadas e entregues pelas Releases do GitHub.
 - Disponível em inglês, português (Brasil), espanhol, russo e chinês simplificado, com seletor de idioma dentro do app.
 
@@ -43,7 +43,7 @@ O Easy Mount EFI fica na barra de menus e lista a partição EFI de cada disco f
 4. Opcional: ative a extensão do Finder (veja [Menu do Finder](#5-menu-do-finder)).
 5. Opcional: escolha o idioma em **Ajustes > Preferências > Idioma** e ative o helper privilegiado em **Ajustes > Segurança**.
 
-O app se atualiza sozinho. Você escolhe quando ele verifica em **Ajustes > Preferências > Atualizações**.
+O app se atualiza sozinho. Você escolhe quando ele verifica as atualizações em: **Ajustes > Preferências > Atualizações**.
 
 ## As telas, uma a uma
 
@@ -52,10 +52,11 @@ O app se atualiza sozinho. Você escolhe quando ele verifica em **Ajustes > Pref
 O Easy Mount EFI fica na barra de menus. Clique no ícone para abrir a janela principal e clique de novo, ou em qualquer outro lugar, para fechá-la. Quando há uma atualização disponível, uma pequena marca colorida aparece no ícone.
 
 ### 2. Janela principal
-|<img alt="Menu Bar Extra" src="PrtSc/Main.png" width=283>|
+|<img alt="Janela Principal" src="PrtSc/Main.png" width=283>|
 |:----------|
-| **Fig. 1**. *Main Window* |
-A janela principal tem um cabeçalho, a lista de partições EFI e um rodapé com três botões (􀅴, 􀣋, 􀆨).
+| **Fig. 1**. *Janela Principal* |
+
+A janela principal tem um cabeçalho, a lista de partições EFI e um rodapé com três botões.
 
 A lista se atualiza sozinha. Conecte ou remova um disco, ou monte uma partição pelo Terminal ou pelo Utilitário de Disco, e a lista acompanha. Imagens de disco são ignoradas. As partições aparecem com o disco de boot primeiro, depois os discos internos e por fim os externos.
 
@@ -64,13 +65,13 @@ A lista se atualiza sozinha. Conecte ou remova um disco, ou monte uma partição
 | Elemento | O que mostra |
 |---|---|
 | Nome do disco | O nome do disco que contém a partição EFI. |
-| **Disco de boot** e bootloader | Aparece na partição de onde você iniciou, junto com o bootloader em uso: OpenCore (com a versão), Clover ou Apple iBoot. |
+| **Disco de boot** e bootloader | Aparece na partição de onde você iniciou, junto com o bootloader em uso: OpenCore, Clover ou Apple iBoot. |
 | **Somente leitura** | Uma etiqueta laranja, exibida enquanto a partição está montada somente para leitura. Veja [Montagem somente leitura](#montagem-somente-leitura). |
 | Segunda linha | O identificador da partição (por exemplo `disk4s1`), se o disco é interno ou externo, o sistema de arquivos e o tamanho. |
-| Botão de backup  􀣔 | Visível com a partição montada. Faz o backup da pasta `EFI` em um ZIP. |
-| Botão de pasta  􀈕 | Visível com a partição montada. Abre o volume no Finder. |
-| Botão de ejetar 􀆥 | Visível só para discos externos de onde você não iniciou. Ejeta o disco físico inteiro. |
-| Interruptor   | Monta ou desmonta a partição. Um indicador de progresso o substitui enquanto a operação roda, e o rótulo diz **Montar** ou **Desmontar**. |
+| Botão de backup | Visível com a partição montada. Faz o backup da pasta `EFI` em um ZIP. |
+| Botão de pasta | Visível com a partição montada. Abre o volume no Finder. |
+| Botão de ejetar | Visível só para discos externos de onde você não iniciou. Ejeta o disco físico inteiro. |
+| Interruptor | Monta ou desmonta a partição. Um indicador de progresso o substitui enquanto a operação roda, e o rótulo diz **Montar** ou **Desmontar**. |
 | **SISTEMA** | Substitui o interruptor nas partições que não podem ser montadas, como a partição de sistema de um Mac Apple Silicon. |
 
 **Quando não há partição EFI**, a janela mostra **Nenhuma partição EFI** e pede para você conectar um disco físico com uma partição EFI.
@@ -92,7 +93,7 @@ Logo depois de uma partição ser montada, o Spotlight começa a indexá-la e po
 
 ### Backup
 
-O botão 􀣔 cria um ZIP da pasta `EFI` com nome como `EFI_09122026_21-14-05.zip` (dia, mês, ano e depois a hora). Se você definiu uma **pasta de backup padrão**, o arquivo vai para lá, e um nome que já existe ganha `_2`, `_3` e assim por diante, em vez de ser sobrescrito. Caso contrário, uma janela de salvar pergunta onde colocá-lo. O ZIP é montado num local temporário e só substitui o destino quando está completo, então um backup que falha nunca destrói um mais antigo. Ao terminar, o arquivo é revelado no Finder.
+O botão cria um ZIP da pasta `EFI` com nome como `EFI_09122026_21-14-05.zip` (dia, mês, ano e depois a hora). Se você definiu uma **pasta de backup padrão**, o arquivo vai para lá, e um nome que já existe ganha `_2`, `_3` e assim por diante, em vez de ser sobrescrito. Caso contrário, uma janela de salvar pergunta onde colocá-lo. O ZIP é montado num local temporário e só substitui o destino quando está completo, então um backup que falha nunca destrói um mais antigo. Ao terminar, o arquivo é revelado no Finder.
 
 ### Ejetar
 
@@ -100,9 +101,9 @@ O botão de ejetar ejeta o **disco físico inteiro** e todos os volumes dele, po
 
 ### 3. Informações do app
 
-|<img alt="Menu Bar Extra" src="PrtSc/Information.png" width=283>|
+|<img alt="Informações do App" src="PrtSc/Information.png" width=283>|
 |:----------|
-| **Fig. 2**. *Information Window* |
+| **Fig. 2**. *Informações do App* |
 
 Abertas pelo botão **i**. Têm três abas.
 
@@ -116,9 +117,10 @@ Abertos pelo botão da engrenagem. Têm duas abas, **Preferências** e **Seguran
 
 ### Preferências
 
-|<img alt="Menu Bar Extra" src="PrtSc/Settings_01.png" width=283>|
+|<img alt="Janela Preferências" src="PrtSc/Settings_01.png" width=283>|
 |:----------|
-| **Fig. 3**. *Preferences Window* |
+| **Fig. 3**. *Janela Preferências* |
+
 | Seção | Opção | O que faz |
 |---|---|---|
 | Geral | **Abrir ao fazer login** | Abre o app quando você inicia a sessão. O macOS pode pedir que você aprove em Ajustes do Sistema; o app oferece um botão que abre a página certa. |
@@ -133,9 +135,9 @@ Abertos pelo botão da engrenagem. Têm duas abas, **Preferências** e **Seguran
 | Backup | **Pasta de backup padrão** | Escolha uma pasta (o app a lembra) ou limpe a escolha para ser perguntado a cada vez. |
 
 ### Segurança
-|<img alt="Menu Bar Extra" src="PrtSc/Settings_02.png" width=283>|
+|<img alt="Janela Segurança" src="PrtSc/Settings_02.png" width=283>|
 |:----------|
-| **Fig. 4**. *Security Window* |
+| **Fig. 4**. *Janela Segurança* |
 
 Esta aba explica e controla como o app obtém direitos de administrador. Os detalhes estão na próxima seção.
 
